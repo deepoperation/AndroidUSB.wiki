@@ -1,0 +1,1 @@
+RATOC REX-USB60MB用のAndroid向けUSB-Serialとの通信コード。RATOC社のオリジナルはAndroid Studioではビルドできないので、かなりリファクタリングしてUSBのReadはできるようにした。FTDI社のd2xx.jarが使えるハードなら流用できる可能性あり。ここのd2xxはかなり古いが、まだリリースを続けている模様なので差し替えすると新しいチップにも対応できる可能性あり
